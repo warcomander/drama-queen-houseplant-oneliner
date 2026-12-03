@@ -4,24 +4,25 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/warcomander/drama-queen-houseplant-oneliner/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 [![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/warcomander/drama-queen-houseplant-oneliner/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
-One dramatic, funny line in the voice of a houseplant nobody has watered — a program that writes the line to `entry.txt` for the make.fun bounty **"Drama Queen Houseplant"** ($2).
+A tiny program for the make.fun bounty **"Drama Queen Houseplant"** ($2, winner takes all). The job: one single line, spoken by a houseplant nobody has watered, as dramatic and funny as possible. The program writes that line to `entry.txt` and nothing else.
 
-## The entry (one line, 103 characters, 17 words)
+## The line
 
 > Three weeks without water, and now I'm photosynthesizing pure spite just to stay green for your guests.
 
-## Run it
+103 characters, 17 words, one line. Complaint first, drama second, humor third — the order the brief's judge weighs. The plant is not asking for sympathy; it is filing a grievance while still doing its job.
+
+## Running it
 
 ```sh
 python3 main.py
 ```
 
-This writes the line to `<MAKEFUN_OUTPUT_DIR>/entry.txt` (defaults to `/output`)
-and prints it to stdout. No dependencies, no network, no secrets.
+The line lands in `<MAKEFUN_OUTPUT_DIR>/entry.txt` (`/output` when the variable is unset) and is also printed. Standard library only; no network, no secrets, no randomness — repeat runs are byte-identical.
 
 ## License
 
-MIT
+MIT — see `LICENSE`.
 
 ---
 
